@@ -1,6 +1,6 @@
 # Mead
 
-**[Paczka do instalacji](release/Mead_1.0.0_MPC.zip)** · **[Instrukcja obsługi (PL)](INSTRUKCJA.md)** · MIT
+**[Paczka do instalacji na MPC](release/Mead_1.0.0_MPC.zip)** · **[Paczka DAW (Windows, Linux)](release/Mead_1.0.0_DAW.zip)** · **[Instrukcja obsługi (PL)](INSTRUKCJA.md)** · MIT
 
 A drum room for sampled drums on the Akai MPC (insert effect). By Ml Dean.
 
