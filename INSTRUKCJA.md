@@ -19,7 +19,7 @@ Perkusja → sampler (LoFi) → głośniki: dół / środek / góra + stopa → 
 
 ## Strony na ekranie
 
-Przyciski 1–6: MAIN, KICK, LOW, MID, HIGH, OH. Z **Shift**: MICS, ROOM, LOFI.
+Strony: MAIN, KICK, LOW, MID, HIGH, OH, MICS, ROOM, LOFI. Wszystkie są w jednym rzędzie przycisków, kolejne przewija się strzałką.
 
 Na stronach KICK, LOW, MID, HIGH, OH i MICS jest przycisk **Solo**. Kilka solo naraz gra razem.
 
