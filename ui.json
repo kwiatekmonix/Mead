@@ -1,0 +1,342 @@
+{
+ "kit": {
+  "theme": "mpc-red"
+ },
+ "qlinkGroups": "rows",
+ "style": {
+  "background": "ff1c140d",
+  "text": "fffff6e4",
+  "muted": "ffc9b48c",
+  "accent": "ffd99a33"
+ },
+ "pages": [
+  {
+   "name": "MAIN",
+   "controls": [
+    {
+     "param": "Mode",
+     "widget": "switch"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Room",
+     "widget": "switch"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Blend",
+     "widget": "knob"
+    },
+    {
+     "param": "Dry",
+     "widget": "knob"
+    },
+    {
+     "param": "Closeness",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Level",
+     "widget": "knob",
+     "polarity": "bipolar"
+    }
+   ],
+   "background": "p0.png"
+  },
+  {
+   "name": "KICK",
+   "controls": [
+    {
+     "param": "Kick Mic",
+     "widget": "knob"
+    },
+    {
+     "param": "Beater",
+     "widget": "knob"
+    },
+    {
+     "param": "Kick Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Kick Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Sens",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Kick In Room",
+     "widget": "knob"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Mic Type",
+     "widget": "switch"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Solo Kick",
+     "widget": "switch"
+    },
+    {
+     "widget": "empty"
+    }
+   ],
+   "background": "p1.png"
+  },
+  {
+   "name": "LOW",
+   "controls": [
+    {
+     "param": "Low Mic",
+     "widget": "knob"
+    },
+    {
+     "param": "Low Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Low Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Low Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Low To OH",
+     "widget": "knob"
+    },
+    {
+     "param": "Low To Room",
+     "widget": "knob"
+    },
+    {
+     "param": "Low Split",
+     "widget": "knob"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Solo Low",
+     "widget": "switch"
+    }
+   ],
+   "background": "p2.png"
+  },
+  {
+   "name": "MID",
+   "controls": [
+    {
+     "param": "Mid Mic",
+     "widget": "knob"
+    },
+    {
+     "param": "Mid Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mid Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Mid Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mid To OH",
+     "widget": "knob"
+    },
+    {
+     "param": "Mid To Room",
+     "widget": "knob"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Solo Mid",
+     "widget": "switch"
+    }
+   ],
+   "background": "p3.png"
+  },
+  {
+   "name": "HIGH",
+   "controls": [
+    {
+     "param": "High Mic",
+     "widget": "knob"
+    },
+    {
+     "param": "High Tune",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "High Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "High Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "High To OH",
+     "widget": "knob"
+    },
+    {
+     "param": "High To Room",
+     "widget": "knob"
+    },
+    {
+     "param": "High Split",
+     "widget": "knob"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Solo High",
+     "widget": "switch"
+    }
+   ],
+   "background": "p4.png"
+  },
+  {
+   "name": "OH",
+   "controls": [
+    {
+     "param": "OH Level",
+     "widget": "knob"
+    },
+    {
+     "param": "OH Height",
+     "widget": "knob"
+    },
+    {
+     "param": "OH Spread",
+     "widget": "knob"
+    },
+    {
+     "param": "OH Bright",
+     "widget": "knob"
+    },
+    {
+     "param": "Solo OH",
+     "widget": "switch"
+    }
+   ],
+   "background": "p5.png"
+  },
+  {
+   "name": "MICS",
+   "controls": [
+    {
+     "param": "Mics Level",
+     "widget": "knob"
+    },
+    {
+     "param": "Distance",
+     "widget": "knob"
+    },
+    {
+     "param": "Mics Spread",
+     "widget": "knob"
+    },
+    {
+     "param": "Low Cut",
+     "widget": "knob"
+    },
+    {
+     "param": "Mics Comp",
+     "widget": "knob"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "widget": "empty"
+    },
+    {
+     "param": "Solo Mics",
+     "widget": "switch"
+    }
+   ],
+   "background": "p6.png"
+  },
+  {
+   "name": "ROOM",
+   "controls": [
+    {
+     "param": "Room Size",
+     "widget": "knob"
+    },
+    {
+     "param": "Walls",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Reverb",
+     "widget": "knob"
+    },
+    {
+     "param": "Predelay",
+     "widget": "knob"
+    }
+   ],
+   "background": "p7.png"
+  },
+  {
+   "name": "LOFI",
+   "controls": [
+    {
+     "param": "Sample Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Bits",
+     "widget": "knob"
+    },
+    {
+     "param": "Filter",
+     "widget": "knob"
+    }
+   ],
+   "background": "p8.png"
+  }
+ ]
+}

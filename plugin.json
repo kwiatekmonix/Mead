@@ -1,0 +1,47 @@
+{
+  "name": "Mead",
+  "manufacturer": "Ml Dean",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "MIMD",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Mead",
+  "knobs": [
+    {
+      "parameter": 2,
+      "label": "Blend"
+    },
+    {
+      "parameter": 5,
+      "label": "Close"
+    },
+    {
+      "parameter": 46,
+      "label": "Reverb"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Room"
+    },
+    {
+      "parameter": 6,
+      "label": "Kick"
+    },
+    {
+      "parameter": 0,
+      "label": "Level"
+    }
+  ],
+  "file32": "VST/mead-arm32.so",
+  "file64": "VST/mead-arm64.so",
+  "description": "Mead: virtual resampling and drum room for sampled drums.",
+  "author": "Ml Dean",
+  "url": "",
+  "license": "MIT"
+}
